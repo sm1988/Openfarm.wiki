@@ -7,9 +7,12 @@
     * SQFT
     * Container
     * In-ground 
+
 * Calendar reminders for seed starting, transplant, harvest and succession planting
 * Garden Design 
     * Plant spacing grid 
+    * Ability to draw their own shapes
+
 * Soil amendments calculator 
 * Soil /compost/ mulch requirement calculator
 * Companion Planting (good and bad both)
@@ -23,5 +26,6 @@
     * best watering regime
     * common pest pressure
  
+* Ability to take notes in/outside the garden
 
 
